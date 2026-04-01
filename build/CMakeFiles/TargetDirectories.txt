@@ -1,0 +1,3 @@
+D:/tanchishegame/build/CMakeFiles/SnakeGame.dir
+D:/tanchishegame/build/CMakeFiles/edit_cache.dir
+D:/tanchishegame/build/CMakeFiles/rebuild_cache.dir

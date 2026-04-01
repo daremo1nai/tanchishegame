@@ -1,0 +1,5 @@
+score=0
+dir=4
+status=1
+snake=20,17
+food=4,14

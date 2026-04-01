@@ -1,0 +1,9 @@
+# ninja log v6
+75	176	7967526927215879	CMakeFiles/SnakeGame.dir/src/Input.cpp.obj	262308e40b032507
+64	565	7967526927115457	CMakeFiles/SnakeGame.dir/src/Food.cpp.obj	3fe51fdb84c4115
+42	572	7967526926904186	CMakeFiles/SnakeGame.dir/src/main.cpp.obj	582da69025428f99
+57	606	7967526927059224	CMakeFiles/SnakeGame.dir/src/Snake.cpp.obj	b2c1fa04a67a2006
+79	676	7967526927255936	CMakeFiles/SnakeGame.dir/src/SaveSystem.cpp.obj	8aa73974c584893c
+70	692	7967526927170693	CMakeFiles/SnakeGame.dir/src/Renderer.cpp.obj	3b23bf5731a62faf
+51	1900	7967526926979495	CMakeFiles/SnakeGame.dir/src/Game.cpp.obj	ea4a4cae48978592
+1901	2157	7967526945480122	SnakeGame.exe	b2622c1311ccfd27
